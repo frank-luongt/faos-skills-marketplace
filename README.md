@@ -8,7 +8,22 @@ The largest open-source AI skills library. Built by the [FAOS Framework](https:/
 
 ## Quick Install
 
-### Claude Code
+### Claude Code (recommended — native plugin marketplace)
+
+Claude Code ships a built-in plugin marketplace. Add this repo once, then install any plugin by name:
+
+```text
+/plugin marketplace add frank-luongt/faos-skills-marketplace
+/plugin install faos-cto@faos-skills-marketplace
+/plugin install faos-architect@faos-skills-marketplace
+```
+
+- The full plugin list is below (see **Agent Plugins (31)**). Every entry installs with `/plugin install <name>@faos-skills-marketplace`.
+- Update later with `/plugin marketplace update faos-skills-marketplace`; list installed plugins via `/plugin list`.
+- Full URL form also works: `/plugin marketplace add https://github.com/frank-luongt/faos-skills-marketplace`
+
+<details>
+<summary>Manual install (legacy — for users not on Claude Code's plugin system)</summary>
 
 ```bash
 # Install a single skill (e.g., code-review)
@@ -17,9 +32,13 @@ cp skills/cowork/code-reviewer/SKILL.md .claude/skills/
 # Install all skills
 cp -r skills/cowork/*/SKILL.md .claude/skills/
 
-# Install an agent plugin (e.g., CTO persona)
+# Install an agent plugin (e.g., CTO persona) — note: this does NOT register with /plugin commands
 cp -r plugins/faos-cto/ ~/.claude/plugins/faos-cto/
 ```
+
+</details>
+
+> **Looking for a plugin called `cowork` or `claude-cowork`?** There isn't one — Claude Code skills live under `skills/cowork/` (platform name), but agent plugins are named `faos-<role>` (e.g., `faos-cto`, `faos-architect`). See the full catalog below.
 
 ### OpenAI Codex
 
