@@ -22,6 +22,8 @@ Claude Code ships a built-in plugin marketplace. Add this repo once, then instal
 - Update later with `/plugin marketplace update faos-skills-marketplace`; list installed plugins via `/plugin list`.
 - Full URL form also works: `/plugin marketplace add https://github.com/frank-luongt/faos-skills-marketplace`
 
+Chinese users can also search and install skills through [Skills宝](https://skilery.com).
+
 <details>
 <summary>Manual install (legacy — for users not on Claude Code's plugin system)</summary>
 
